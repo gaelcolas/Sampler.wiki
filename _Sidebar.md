@@ -4,7 +4,6 @@
 
 - [Add Sample](Add-Sample)
 - [Convert SamplerHashtableToString](Convert-SamplerHashtableToString)
-- [Get BuildVersion](Get-BuildVersion)
 - [Get BuiltModuleVersion](Get-BuiltModuleVersion)
 - [Get ClassBasedResourceName](Get-ClassBasedResourceName)
 - [Get CodeCoverageThreshold](Get-CodeCoverageThreshold)
@@ -13,6 +12,7 @@
 - [Get PesterOutputFileFileName](Get-PesterOutputFileFileName)
 - [Get Psm1SchemaName](Get-Psm1SchemaName)
 - [Get SamplerAbsolutePath](Get-SamplerAbsolutePath)
+- [Get SamplerBuildVersion](Get-SamplerBuildVersion)
 - [Get SamplerBuiltModuleBase](Get-SamplerBuiltModuleBase)
 - [Get SamplerBuiltModuleManifest](Get-SamplerBuiltModuleManifest)
 - [Get SamplerCodeCoverageOutputFile](Get-SamplerCodeCoverageOutputFile)
