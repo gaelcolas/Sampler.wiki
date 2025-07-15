@@ -1,6 +1,6 @@
 # Welcome to the Sampler wiki
 
-<sup>*Sampler v0.118.4-preview0003*</sup>
+<sup>*Sampler v0.119.0-preview0001*</sup>
 
 Here you will find all the information you need to make use of Sampler.
 
