@@ -1,6 +1,6 @@
 # Welcome to the Sampler wiki
 
-<sup>*Sampler v0.119.2-preview0002*</sup>
+<sup>*Sampler v0.119.2-preview0003*</sup>
 
 Here you will find all the information you need to make use of Sampler.
 
@@ -10,18 +10,13 @@ for this repository.
 
 ## Getting started
 
-To get started either:
-
-- Install from the PowerShell Gallery using PowerShellGet by running the
-  following command:
-
-```powershell
-Install-Module -Name Sampler -Repository PSGallery
-```
+See the section [[Getting started]]
 
 ## Prerequisites
 
-- PowerShell 5.1 or higher
+- PowerShell 5.or higher
+
+The build command will download all other modules required (if you choose too) into the `RequiredModules` folder of your module project for you. 
 
 ## Change log
 

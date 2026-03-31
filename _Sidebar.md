@@ -1,5 +1,9 @@
 ﻿[Home](Home)
 
+### General
+
+- [Getting started](Getting-started)
+
 ### Commands
 
 - [Add Sample](Add-Sample)
