@@ -5,18 +5,11 @@ Create a module scaffolding and add samples & build pipeline.
 
 ## SYNTAX
 
-### ByModuleType (Default)
 ```
-New-SampleModule -DestinationPath <String> [-ModuleType <String>] [-ModuleAuthor <String>] -ModuleName <String>
- [-ModuleDescription <String>] [-CustomRepo <String>] [-ModuleVersion <String>] [-LicenseType <String>]
- [-SourceDirectory <String>] [<CommonParameters>]
-```
-
-### ByFeature
-```
-New-SampleModule -DestinationPath <String> [-ModuleAuthor <String>] -ModuleName <String>
- [-ModuleDescription <String>] [-CustomRepo <String>] [-ModuleVersion <String>] [-LicenseType <String>]
- [-SourceDirectory <String>] [-Features <String[]>] [<CommonParameters>]
+New-SampleModule [-DestinationPath] <String> [[-ModuleType] <String>] [[-ModuleAuthor] <String>]
+ [-ModuleName] <String> [[-ModuleDescription] <String>] [[-CustomRepo] <String>] [[-ModuleVersion] <String>]
+ [[-MainGitBranch] <String>] [[-LicenseType] <String>] [[-SourceDirectory] <String>] [[-Features] <String[]>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -33,6 +26,16 @@ guildelines.
 New-SampleModule -DestinationPath . -ModuleType CompleteSample -ModuleAuthor "Gael Colas" -ModuleName MyModule -ModuleVersion 0.0.1 -ModuleDescription "a sample module" -LicenseType MIT -SourceDirectory Source
 ```
 
+### EXAMPLE 2
+```
+# Non-interactive, feature-driven scaffolding for a CustomModule. Because every
+# required parameter is supplied, no prompts are shown and only the requested
+# features are included (no Azure Pipelines, no GitHub-specific files, etc.).
+C:\src> New-SampleModule -DestinationPath .\output\test\ -ModuleName testMod `
+            -ModuleDescription 'test module by features' -CustomRepo 'PSGallery' `
+            -Features Enum,Classes,git,UnitTests
+```
+
 ## PARAMETERS
 
 ### -CustomRepo
@@ -44,7 +47,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 6
 Default value: PSGallery
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -61,7 +64,7 @@ Parameter Sets: (All)
 Aliases: Path
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -69,14 +72,18 @@ Accept wildcard characters: False
 
 ### -Features
 If you'd rather select specific features from this template to build your module, use this parameter instead.
+Valid values mirror the Plaster template feature choices:
+    All, Enum, Classes, DSCResources, ClassDSCResource, SampleScripts,
+    git, gitversion, github, vscode, codecov, azurepipelines,
+    Gherkin, UnitTests, ModuleQuality, Build, AppVeyor, TestKitchen.
 
 ```yaml
 Type: String[]
-Parameter Sets: ByFeature
+Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 11
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -92,8 +99,23 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 9
 Default value: MIT
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -MainGitBranch
+The name of the default Git branch to configure in templates that use Git (defaults to 'main').
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 8
+Default value: Main
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -107,7 +129,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 3
 Default value: $env:USERNAME
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -122,7 +144,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 5
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -137,7 +159,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -151,14 +173,15 @@ Preset of module you would like to create:
     - SimpleModule
     - SimpleModule_NoBuild
     - dsccommunity
+    - CustomModule
 
 ```yaml
 Type: String
-Parameter Sets: ByModuleType
+Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 2
 Default value: SimpleModule
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -174,7 +197,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 7
 Default value: 0.0.1
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -191,7 +214,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 10
 Default value: Source
 Accept pipeline input: False
 Accept wildcard characters: False

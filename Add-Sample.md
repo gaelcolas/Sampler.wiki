@@ -74,6 +74,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## NOTES
 This module requires and uses Plaster.
+The culture-aware manifest path is
+resolved at runtime against either Plaster v2.x (`Get-PlasterManifestPathForCulture`)
+or Plaster v1.x (`GetPlasterManifestPathForCulture`), so `Add-Sample` works
+with both major Plaster versions.
 
 ## RELATED LINKS
 
