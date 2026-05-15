@@ -23,6 +23,7 @@
 - [Get SamplerCodeCoverageOutputFileEncoding](Get-SamplerCodeCoverageOutputFileEncoding)
 - [Get SamplerModuleInfo](Get-SamplerModuleInfo)
 - [Get SamplerModuleRootPath](Get-SamplerModuleRootPath)
+- [Get SamplerProjectBuildInfo](Get-SamplerProjectBuildInfo)
 - [Get SamplerProjectName](Get-SamplerProjectName)
 - [Get SamplerSourcePath](Get-SamplerSourcePath)
 - [Invoke SamplerGit](Invoke-SamplerGit)
