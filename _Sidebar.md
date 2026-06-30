@@ -3,6 +3,7 @@
 ### General
 
 - [Getting started](Getting-started)
+- [Workspace Dependencies](Workspace-Dependencies)
 
 ### Commands
 
@@ -26,11 +27,13 @@
 - [Get SamplerProjectBuildInfo](Get-SamplerProjectBuildInfo)
 - [Get SamplerProjectName](Get-SamplerProjectName)
 - [Get SamplerSourcePath](Get-SamplerSourcePath)
+- [Get SamplerWorkspaceBuiltModulePath](Get-SamplerWorkspaceBuiltModulePath)
 - [Invoke SamplerGit](Invoke-SamplerGit)
 - [Merge JaCoCoReport](Merge-JaCoCoReport)
 - [New SampleModule](New-SampleModule)
 - [New SamplerJaCoCoDocument](New-SamplerJaCoCoDocument)
 - [New SamplerPipeline](New-SamplerPipeline)
+- [New SamplerWorkspaceModuleLink](New-SamplerWorkspaceModuleLink)
 - [Out SamplerXml](Out-SamplerXml)
 - [Set SamplerPSModulePath](Set-SamplerPSModulePath)
 - [Split ModuleVersion](Split-ModuleVersion)

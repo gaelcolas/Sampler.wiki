@@ -1,6 +1,6 @@
 # Welcome to the Sampler wiki
 
-<sup>*Sampler v0.119.2-preview0008*</sup>
+<sup>*Sampler v0.120.0-preview0001*</sup>
 
 Here you will find all the information you need to make use of Sampler.
 
@@ -11,6 +11,12 @@ for this repository.
 ## Getting started
 
 See the section [[Getting started]]
+
+## Working across related repositories
+
+See [[Workspace-Dependencies]] for how to link sibling workspace module builds
+into the local output path so they are discoverable during builds and tests
+without publishing them to a feed.
 
 ## Prerequisites
 
