@@ -8,8 +8,8 @@ Create a module scaffolding and add samples & build pipeline.
 ```
 New-SampleModule [-DestinationPath] <String> [[-ModuleType] <String>] [[-ModuleAuthor] <String>]
  [-ModuleName] <String> [[-ModuleDescription] <String>] [[-CustomRepo] <String>] [[-ModuleVersion] <String>]
- [[-MainGitBranch] <String>] [[-LicenseType] <String>] [[-SourceDirectory] <String>] [[-Features] <String[]>]
- [<CommonParameters>]
+ [[-MainGitBranch] <String>] [[-LicenseType] <String>] [[-SourceDirectory] <String>] [[-GitHubOwner] <String>]
+ [[-Features] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -79,6 +79,24 @@ Valid values mirror the Plaster template feature choices:
 
 ```yaml
 Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 12
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GitHubOwner
+The GitHub owner (personal account or organization) that will host and publish the module.
+For non-dsccommunity module types this maps to the `GitHubOwner` Plaster parameter.
+For `dsccommunity` module types it maps to the `GitHubOwnerDscCommunity` Plaster parameter.
+Supplying this parameter suppresses the interactive GitHub-owner prompt regardless of module type.
+
+```yaml
+Type: String
 Parameter Sets: (All)
 Aliases:
 
