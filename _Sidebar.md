@@ -28,6 +28,7 @@
 - [Get SamplerProjectName](Get-SamplerProjectName)
 - [Get SamplerSourcePath](Get-SamplerSourcePath)
 - [Get SamplerWorkspaceBuiltModulePath](Get-SamplerWorkspaceBuiltModulePath)
+- [Get SamplerWorkspaceLinkedModuleRoot](Get-SamplerWorkspaceLinkedModuleRoot)
 - [Invoke SamplerGit](Invoke-SamplerGit)
 - [Merge JaCoCoReport](Merge-JaCoCoReport)
 - [New SampleModule](New-SampleModule)
