@@ -1,6 +1,6 @@
 # Welcome to the Sampler wiki
 
-<sup>*Sampler v0.120.0-preview0004*</sup>
+<sup>*Sampler v0.120.0-preview0005*</sup>
 
 Here you will find all the information you need to make use of Sampler.
 
@@ -17,6 +17,11 @@ See the section [[Getting started]]
 See [[Workspace-Dependencies]] for how to link sibling workspace module builds
 into the local output path so they are discoverable during builds and tests
 without publishing them to a feed.
+
+## GitHub Copilot integration
+
+See [[Copilot-Instructions-Template]] for how to scaffold GitHub Copilot
+instruction files and a `validate-changes` skill into a new or existing module.
 
 ## Prerequisites
 

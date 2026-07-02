@@ -2,6 +2,7 @@
 
 ### General
 
+- [Copilot Instructions Template](Copilot-Instructions-Template)
 - [Getting started](Getting-started)
 - [Workspace Dependencies](Workspace-Dependencies)
 
