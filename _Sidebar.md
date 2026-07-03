@@ -4,6 +4,7 @@
 
 - [Copilot Instructions Template](Copilot-Instructions-Template)
 - [Getting started](Getting-started)
+- [Type Accelerators](Type-Accelerators)
 - [Workspace Dependencies](Workspace-Dependencies)
 
 ### Commands
