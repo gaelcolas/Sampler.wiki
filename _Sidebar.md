@@ -3,6 +3,7 @@
 ### General
 
 - [Copilot Instructions Template](Copilot-Instructions-Template)
+- [Documentation and WikiSource](Documentation-and-WikiSource)
 - [Getting started](Getting-started)
 - [Type Accelerators](Type-Accelerators)
 - [Workspace Dependencies](Workspace-Dependencies)

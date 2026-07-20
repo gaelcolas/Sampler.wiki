@@ -1,6 +1,6 @@
 # Welcome to the Sampler wiki
 
-<sup>*Sampler v0.120.0*</sup>
+<sup>*Sampler v0.120.1-preview0001*</sup>
 
 Here you will find all the information you need to make use of Sampler.
 
@@ -22,6 +22,12 @@ without publishing them to a feed.
 
 See [[Copilot-Instructions-Template]] for how to scaffold GitHub Copilot
 instruction files and a `validate-changes` skill into a new or existing module.
+
+## Module documentation and GitHub wikis
+
+See [[Documentation-and-WikiSource]] for how to generate public command
+documentation, external help, custom WikiSource pages, sidebars, and wiki
+release artifacts with `DscResource.DocGenerator`.
 
 ## Exporting classes as type accelerators
 
